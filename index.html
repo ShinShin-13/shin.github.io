@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Maggie Curry | Cooking Like a Chef</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f7f4ef;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navigation */
+nav{
+    background:#8B0000;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    letter-spacing:1px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* Hero */
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1500&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+.hero button{
+    background:#ff9800;
+    border:none;
+    color:white;
+    padding:15px 35px;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.hero button:hover{
+    background:#e67e00;
+    transform:scale(1.05);
+}
+
+/* Section */
+
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    color:#8B0000;
+    font-size:36px;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#8B0000;
+    margin-bottom:10px;
+}
+
+.ingredients{
+    background:#fff3cd;
+    border-left:6px solid orange;
+    padding:25px;
+    border-radius:12px;
+}
+
+.ingredients ul{
+    margin-top:15px;
+    padding-left:20px;
+}
+
+.steps{
+    margin-top:30px;
+}
+
+.steps li{
+    margin-bottom:15px;
+}
+
+/* Chef Tips */
+
+.tip{
+    background:#8B0000;
+    color:white;
+    padding:40px;
+    border-radius:15px;
+    text-align:center;
+    font-size:20px;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<h2>🍛 My Maggie Curry</h2>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Recipe</a></li>
+<li><a href="#">Chef Tips</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<div>
+<h1>Cook Maggie Curry Like a Chef</h1>
+<p>Simple ingredients. Restaurant-quality taste.</p>
+<button>Start Cooking</button>
+</div>
+</div>
+
+<section>
+
+<h2 class="section-title">Why You'll Love This Recipe</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Rich Curry Flavor</h3>
+<p>Homemade curry gravy infused with aromatic spices that coat every strand of Maggie noodles.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Chef Presentation</h3>
+<p>Cook and plate your Maggie just like a professional restaurant chef.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80">
+<div class="card-content">
+<h3>Ready in 15 Minutes</h3>
+<p>Perfect for busy weekdays while still tasting amazing.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Ingredients</h2>
+
+<div class="ingredients">
+
+<ul>
+<li>2 packs Maggie Curry Noodles</li>
+<li>1 tbsp Butter</li>
+<li>2 cloves Garlic (minced)</li>
+<li>1 Onion (sliced)</li>
+<li>1 Egg</li>
+<li>Chicken slices</li>
+<li>Mushrooms</li>
+<li>Spring onions</li>
+<li>200ml Milk</li>
+<li>Cheese (optional)</li>
+<li>Black pepper</li>
+</ul>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Cooking Steps</h2>
+
+<ol class="steps">
+<li>Sauté butter, garlic and onion until fragrant.</li>
+<li>Add chicken and mushrooms, then cook until golden.</li>
+<li>Pour in milk and seasoning.</li>
+<li>Add the Maggie curry seasoning and stir well.</li>
+<li>Cook the noodles until perfectly coated with curry sauce.</li>
+<li>Top with egg, spring onions and black pepper.</li>
+<li>Serve immediately while hot.</li>
+</ol>
+
+</section>
+
+<section>
+
+<div class="tip">
+<h2>👨‍🍳 Chef's Secret</h2>
+
+<p>
+Use butter instead of oil and add a splash of milk at the end for a rich,
+creamy curry flavour that tastes like restaurant-quality Maggie.
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>🍜 My Maggie Curry | Cooking Like a Chef</h3>
+
+<p>Made with ❤️ for home cooks.</p>
+
+</footer>
+
+</body>
+</html>
